@@ -2,7 +2,7 @@ Welcome to the Rep1 wiki!
 
 **# Lets see how it works**
 
-Can we make some [[link me to](www.msn.com)]?
+Can we make some [[link me to](page 1)]?
 
 * samp 1
 * samp 2
